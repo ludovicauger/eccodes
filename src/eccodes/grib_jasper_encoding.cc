@@ -17,6 +17,7 @@
 #undef PACKAGE_STRING
 #undef PACKAGE_TARNAME
 #undef PACKAGE_VERSION
+#include "/scratch/work/auger/ECCODES/eccodes/jas_math.h"
 #include "jasper/jasper.h"
 #define MAXOPTSSIZE 1024
 

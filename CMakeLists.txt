@@ -90,6 +90,7 @@ if( CMAKE_CXX_COMPILER_ID STREQUAL "Cray" )
     set(CMAKE_CXX_FLAGS "-hstd=c++11 ${CMAKE_CXX_FLAGS}")
 endif()
 
+set(CMAKE_CXX_FLAGS "-lstdc++ ${CMAKE_CXX_FLAGS}")
 ecbuild_add_option( FEATURE PRODUCT_GRIB
     DESCRIPTION "Support for the product GRIB"
     DEFAULT ON )
